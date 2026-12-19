@@ -16,7 +16,7 @@ const PORT = 8003;
 
 // Connect to MongoDB
 connectToMongoDB(
-	'mongodb+srv://ahsansatti402:ahsan2233@cluster0.vjrkif1.mongodb.net/short-url'
+	''
 ).then(() => console.log('Mongodb connected'));
 
 // Middleware to parse JSON and URL-encoded data
